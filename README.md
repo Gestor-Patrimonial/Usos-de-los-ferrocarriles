@@ -1,1 +1,2 @@
 # Usos-de-los-ferrocarriles
+A sus instalaciones concurrirá el mayor porcentaje de bodegas porque ahí está acumulada la más vasta masa de población y la mayor parte de la capacidad de elaboración del país; sin perjuicio de la posición de Rosario y Bahía Blanca con respecto a la zona cereal, a la frutera ya la vinícola, Buenos Aires tendrá la primacía en el embarque de estos productos, en la recepción de los artículos manufacturados, del combustible etc. 
